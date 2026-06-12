@@ -137,12 +137,15 @@ http://127.0.0.1:5000
 
 
 ### Prediction Result
+<img width="1456" height="742" alt="image" src="https://github.com/user-attachments/assets/dcb3c692-a29b-4758-8052-77d5444dfe67" />
 
-(Add Screenshot)
+<img width="1405" height="827" alt="image" src="https://github.com/user-attachments/assets/6f4e2204-3718-4d49-819d-a23a194ddfec" />
+
 
 ### Feature Importance Graph
 
-(Add Screenshot)
+<img width="1369" height="583" alt="image" src="https://github.com/user-attachments/assets/cc607fae-63b0-4663-844d-c6662c81e810" />
+
 
 ---
 
